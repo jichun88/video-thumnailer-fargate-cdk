@@ -1,0 +1,15 @@
+{
+  "vpc-provider:account=YOUR-ACCOUNT-ID:filter.isDefault=true:region=ap-northeast-2:returnAsymmetricSubnets=true": {
+    "vpcId": "vpc-xxxxxxxx",
+    "vpcCidrBlock": "172.31.0.0/16",
+    "ownerAccountId": "YOUR-ACCOUNT-ID",
+    "availabilityZones": [],
+    "subnetGroups": [
+      {
+        "name": "Public",
+        "type": "Public",
+        "subnets": []
+      }
+    ]
+  }
+}
